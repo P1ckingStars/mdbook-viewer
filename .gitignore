@@ -1,0 +1,10 @@
+# Bazel build artifacts (symlinks to cache)
+/bazel-*
+
+# Editor / IDE local config
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
